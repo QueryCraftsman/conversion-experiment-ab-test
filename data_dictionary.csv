@@ -1,0 +1,10 @@
+column,type,description,nullable
+user_id,int,Unique experiment participant identifier.,No
+variant,string,Randomized experiment assignment: control or treatment.,No
+country,string,"User country: Spain, France, Italy, Germany, or UK.",No
+os,string,"User operating system: Android, iOS, or other.",No
+is_converted,int (0/1),Whether the user completed the target conversion.,No
+assignment_date,datetime,Timestamp when the user was assigned/exposed to the experiment.,No
+conversion_date,datetime,Timestamp of conversion. Missing when the user did not convert.,Yes
+prior_30d_sessions,nullable int,Sessions in the 30 days before assignment. Missing for a small share with unavailable history.,Yes
+is_existing_user,nullable int (0/1),"1 if prior activity exists, 0 if not. Missing when pre-experiment history is unavailable.",Yes
